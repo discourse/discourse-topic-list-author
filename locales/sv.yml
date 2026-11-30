@@ -5,3 +5,8 @@
 # https://translate.discourse.org/
 
 sv:
+  author: "Författare"
+  theme_metadata:
+    settings:
+      column_position: "Ändrar placeringen av kolumnen Författare. Mobiler stöder inte alternativet ”center”, och placeringen ändras till ”left”."
+  original_poster_link: "%{username}:s profil, ursprunglig skribent"
